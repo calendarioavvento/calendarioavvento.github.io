@@ -297,6 +297,13 @@ function collega(s) {
   adatta();
 }
 
+/* in fondo alla pagina il bottone si toglie, per non coprire la neve e la frase */
+function vicinoAlFondo() {
+  $("#vai").classList.toggle("via-ora", innerHeight + scrollY > document.documentElement.scrollHeight - 130);
+}
+addEventListener("scroll", vicinoAlFondo, { passive: true });
+addEventListener("resize", vicinoAlFondo);
+
 /* ---------- avvio ---------- */
 numeri(leggi("aperti")).forEach(n => aperti.add(n));
 disegna(true);

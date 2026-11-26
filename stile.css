@@ -232,7 +232,11 @@ h1, h2 { font-family: "Playfair Display", serif; font-weight: 400; }
 @media (prefers-reduced-motion: reduce) { .finale .in-alto, .finale .in-basso { opacity: 1; visibility: visible; } }
 
 /* versione vera */
-#pagina { padding-top: env(safe-area-inset-top); margin-bottom: calc(96px + env(safe-area-inset-bottom)); }
+/* la pagina finisce dove finisce la neve (la striscia sotto la barra dell'iPhone resta bianca) */
+html { overscroll-behavior-y: none; }
+#pagina { padding-top: env(safe-area-inset-top); padding-bottom: env(safe-area-inset-bottom); background: linear-gradient(to top, #F5EBDD env(safe-area-inset-bottom, 0px), transparent env(safe-area-inset-bottom, 0px)); }
+#vai { transition: opacity .25s; }
+#vai.via-ora { opacity: 0; pointer-events: none; }
 #vai { position: fixed; left: 50%; bottom: calc(16px + env(safe-area-inset-bottom)); transform: translateX(-50%); white-space: nowrap; z-index: 5; }
 #vai:disabled { cursor: default; }
 #avviso { bottom: calc(90px + env(safe-area-inset-bottom)); }
