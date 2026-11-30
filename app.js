@@ -247,7 +247,7 @@ function lettera() {
         <div class="data">${testoSicuro(c.data)}</div>
         <div class="saluto">${testoSicuro(c.saluto)}</div>
         <div class="corpo">${righe}<h2>${testoSicuro(c.titolo)}.</h2></div>
-        <div class="chiusa"><span class="ceralacca">♥</span><span class="firma">Con amore,<br>${testoSicuro(c.firma)}</span></div>
+        <div class="chiusa"><span class="ceralacca">♥</span><span class="firma">${testoSicuro(c.chiusa)}<br>${testoSicuro(c.firma)}</span></div>
       </div>
       <div class="faccia retro foto">${cornice(c.foto)}</div></div></div>
     <button class="pillola indietro" data-fa="gira">${GIRO}Gira la lettera</button>

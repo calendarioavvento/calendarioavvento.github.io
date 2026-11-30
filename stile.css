@@ -119,12 +119,15 @@ h1, h2 { font-family: "Playfair Display", serif; font-weight: 400; }
 
 /* lettera quadrata: le misure seguono la larghezza del foglio */
 .lettera { margin: auto 0; container-type: inline-size; }
-.quadrata .faccia { aspect-ratio: 1; min-height: 0; width: 100%; overflow: hidden; }
-.quadrata .faccia.carta { padding: 5cqw 6.5cqw; }
+/* il lato scritto e' alto quanto serve al testo; la foto dietro resta quadrata */
+.quadrata .faccia { min-height: 0; width: 100%; overflow: hidden; }
+.quadrata .faccia.carta { padding: 6cqw 7cqw; }
+.quadrata .faccia.retro.foto { aspect-ratio: 1; align-self: center; }
 .quadrata .carta .data { font-size: 4.8cqw; line-height: 1; }
-.quadrata .carta .saluto { font-size: 7.6cqw; line-height: 1; margin: 1cqw 0; }
-.quadrata .carta .corpo p { font-size: 5.6cqw; line-height: 1.05; }
-.quadrata .carta .corpo h2 { font-size: 6.2cqw; line-height: 1.05; }
+.quadrata .carta .saluto { font-size: 7.6cqw; line-height: 1; margin: 1cqw 0 2.5cqw; }
+.quadrata .carta .corpo { gap: 2.6cqw; }
+.quadrata .carta .corpo p { font-size: 5.8cqw; line-height: 1.1; }
+.quadrata .carta .corpo h2 { font-size: 6.4cqw; line-height: 1.1; }
 .quadrata .carta .chiusa { margin-top: 1cqw; }
 .quadrata .carta .firma { font-size: 5.8cqw; line-height: 1; }
 .quadrata .carta .ceralacca { width: 12cqw; height: 12cqw; font-size: 5cqw; }

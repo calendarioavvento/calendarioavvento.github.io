@@ -5,8 +5,8 @@
 const LOCKER = "Missione di oggi: passa al locker.\nC'è una sorpresa con il tuo nome.\nIl codice te lo mando io.";
 window.CONTENUTI = {
   1:  { etichetta: "UNA LETTERA", disegno: "busta", foto: "foto/01.jpg", titolo: "Mancano 10 giorni al nostro abbraccio",
-        data: "1 dicembre 2026", saluto: "Amore mio,", firma: "Teo",
-        testo: "da oggi hai un regalo al giorno fino a Natale.\nAlcuni arrivano da lontano, altri te li do io.\nOgni pacco che apri è un giorno in meno senza di me." },
+        data: "1 dicembre 2026", saluto: "Amore mio,", chiusa: "Con tantiffimo amore,", firma: "Teo",
+        testo: "volevo regalarti qualcosa che non finisse in un giorno solo. Così te ne ho preparati ventiquattro.\nIn questi giorni siamo lontani, e la cosa che mi manca di più sono le cose piccole: averti accanto senza dover dire niente, sentirti ridere, baciarti quando mi va (cioè sempre).\nNon posso essere lì ogni mattina, ma posso fare in modo che ogni mattina tu trovi qualcosa di mio. Un modo per dirti che ci sono e che ti amo, anche da qui.\nGrazie per come mi fai stare. Con te mi sento a casa, ovunque siamo.\nOgni regalino che apri è un giorno in meno senza di me." },
   2:  { etichetta: "UN DOLCE", disegno: "gommose", titolo: "Caramelle in arrivo", testo: LOCKER },
   3:  { etichetta: "UN BUONO", disegno: "ciak", titolo: "Film", testo: "Scegli tu il film e lo guardiamo insieme in videochiamata.", coupon: "Valido stasera" },
   4:  { etichetta: "UN RICORDO", disegno: "foto", foto: "foto/04.jpg", retro: "cuori", titolo: "La nostra prima foto insieme", testo: "Mamma mia quanto ero bruttino.\nPerò è comunque un bel ricordo.\nE spesso ripenso che se non fossi uscito quella sera mi sarei perso un qualcosa di meraviglioso." },
